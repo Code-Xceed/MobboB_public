@@ -1,0 +1,29 @@
+plugins {
+    id 'net.fabricmc.fabric-loom'
+}
+
+base.archivesName = "mobbob-fabric-${target.minecraft_version}"
+sourceSets.main.java.srcDir '../common/src/main/java'
+
+// Each version selects one implementation of the renderer, pose and screen APIs.
+target.compat_sources.split(',').each { api ->
+    sourceSets.main.java.srcDir "src/compat/${api}"
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${target.minecraft_version}"
+    implementation "net.fabricmc:fabric-loader:${target.fabric_loader}"
+}
+
+processResources {
+    def properties = [
+            version: project.version,
+            minecraft: target.minecraft_version,
+            loader: target.fabric_loader,
+            java: target.java_version
+    ]
+    inputs.properties(properties)
+    filesMatching('fabric.mod.json') {
+        expand(properties)
+    }
+}

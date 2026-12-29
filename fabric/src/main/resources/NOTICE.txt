@@ -1,0 +1,8 @@
+MobboB by CodeXceed
+Unofficial Minecraft mod. Mojang and Microsoft have not approved or endorsed this project.
+
+Source: https://github.com/Code-Xceed/MobboB_public
+
+Inspired by the Hikaru hamburger meme.
+Code and animation implementation were developed with substantial generative AI assistance.
+No generative AI service is used during gameplay.

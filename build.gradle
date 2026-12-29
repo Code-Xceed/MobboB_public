@@ -1,0 +1,15 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version '1.20.2' apply false
+}
+
+def target = new Properties()
+file("versionProperties/${mc_ver}.properties").withInputStream { target.load(it) }
+subprojects {
+    ext.target = target
+    group = rootProject.group
+    version = mod_version
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.release = target.java_version as int
+    }
+}

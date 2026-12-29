@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "com.codex.bobbob.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftMixin", "KeyboardMixin", "StateMixin", "LivingRendererMixin",
+    "ModelFeatureMixin", "ChannelAccessor", "SoundEngineMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

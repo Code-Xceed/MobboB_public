@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "mobbob",
+  "version": "${version}",
+  "name": "MobboB",
+  "description": "Players, villagers, animals and mobs dance to a shared beat. Press K to adjust the moves and music.",
+  "authors": [
+    "CodeXceed"
+  ],
+  "contact": {
+    "homepage": "https://github.com/Code-Xceed/MobboB_public",
+    "sources": "https://github.com/Code-Xceed/MobboB_public",
+    "issues": "https://github.com/Code-Xceed/MobboB_public/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/mobbob/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.codex.bobbob.MobboB"
+    ]
+  },
+  "mixins": [
+    "mobbob.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader}",
+    "minecraft": "=${minecraft}",
+    "java": ">=${java}"
+  }
+}
